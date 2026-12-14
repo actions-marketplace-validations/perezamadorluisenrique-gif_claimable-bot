@@ -1,0 +1,6 @@
+{
+  "name": "claimable-bot",
+  "private": true,
+  "type": "module",
+  "license": "MIT"
+}
